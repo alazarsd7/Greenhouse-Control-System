@@ -1,0 +1,9 @@
+{
+    "plant": "Plant C",
+    "min_temp": 18,
+    "max_temp": 35,
+    "min_humidity": 15,
+    "max_humidity": 65,
+    "min_soil": 30,
+    "min_light": 1600
+}
